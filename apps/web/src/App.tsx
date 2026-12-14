@@ -100,7 +100,7 @@ export function App() {
     <main className="shell">
       <header className="hero">
         <div>
-          <p className="eyebrow">Day 31 · AI Notes</p>
+          <p className="eyebrow">Day 31 · AI Notes · demo deploy v2</p>
           <h1>Заметки с AI</h1>
           <p className="subtitle">Резюме и теги появляются автоматически. Ключи API остаются на сервере.</p>
         </div>
