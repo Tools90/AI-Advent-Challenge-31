@@ -218,7 +218,15 @@ export function App() {
                       <p>{note.summary}</p>
                       <div className="tags">
                         {note.tags.map((tag) => (
-                          <span key={tag}>{tag}</span>
+                          <button
+                            key={tag}
+                            type="button"
+                            className="tag-link"
+                            onClick={() => setTagQuery(tag)}
+                            title="Найти заметки с этим тегом"
+                          >
+                            {tag}
+                          </button>
                         ))}
                       </div>
                     </div>
@@ -249,6 +257,7 @@ export function App() {
     </main>
   );
 }
+
 
 
 

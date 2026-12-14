@@ -185,9 +185,9 @@ export default function App() {
                   <Text style={styles.aiText}>{note.summary}</Text>
                   <View style={styles.tags}>
                     {note.tags.map((tag) => (
-                      <Text style={styles.tag} key={tag}>
-                        {tag}
-                      </Text>
+                      <Pressable key={tag} onPress={() => setTagQuery(tag)} style={styles.tag}>
+                        <Text style={styles.tagText}>{tag}</Text>
+                      </Pressable>
                     ))}
                   </View>
                 </View>
@@ -291,10 +291,12 @@ const styles = StyleSheet.create({
   aiLabel: { color: "#67e8f9", fontSize: 9, fontWeight: "700", letterSpacing: 1.2 },
   aiText: { color: "#c6f6ff", fontSize: 13, lineHeight: 19 },
   tags: { flexDirection: "row", flexWrap: "wrap", gap: 6 },
-  tag: { color: "#a5f3fc", borderWidth: 1, borderColor: "#226b7c", borderRadius: 999, paddingHorizontal: 7, paddingVertical: 3, fontSize: 10 },
+  tag: { borderWidth: 1, borderColor: "#226b7c", borderRadius: 999, paddingHorizontal: 7, paddingVertical: 3 },
+  tagText: { color: "#a5f3fc", fontSize: 10 },
   secondary: { alignSelf: "flex-start", paddingHorizontal: 12, paddingVertical: 9, borderRadius: 9, borderWidth: 1, borderColor: "#2b4d63", backgroundColor: "#0d2837" },
   secondaryText: { color: "#a5f3fc", fontWeight: "700", fontSize: 12 },
 });
+
 
 
 

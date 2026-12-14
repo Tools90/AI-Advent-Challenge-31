@@ -360,12 +360,23 @@ textarea::placeholder {
   gap: 6px;
 }
 
-.tags span {
+.tags span,
+.tags .tag-link {
   padding: 4px 7px;
   border: 1px solid #226b7c;
   border-radius: 999px;
+  background: transparent;
   color: #a5f3fc;
   font: 10px "Cascadia Code", Consolas, monospace;
+}
+
+.tags .tag-link {
+  cursor: pointer;
+}
+
+.tags .tag-link:hover {
+  background: #0f3d4a;
+  border-color: #22d3ee;
 }
 
 .ai-pending {
@@ -448,6 +459,7 @@ textarea::placeholder {
     min-height: 170px;
   }
 }
+
 
 
 
